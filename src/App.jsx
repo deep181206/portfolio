@@ -1,6 +1,7 @@
 
 import { useState } from "react";
 import { motion } from "framer-motion";
+import profile from "./assets/profile.png";
 
 import {
   Mail,
@@ -254,7 +255,7 @@ function App() {
                 shadow-indigo-500/20">
 
                 <img
-                  src="/profile.jpeg"
+                  src={profile}
                   alt="Deepak M. - Full Stack Developer"
                   className="w-full h-full object-cover"
                 />
@@ -532,7 +533,7 @@ function App() {
       {[
         {
           title: "Programming Languages",
-          skills: ["Java", "Python", "C++", "JavaScript"]
+          skills: ["Java", "C++", "JavaScript"]
         },
         {
           title: "Frontend Development",
@@ -540,11 +541,11 @@ function App() {
         },
         {
           title: "Backend Development",
-          skills: ["Java Spring Boot", "Node.js", "Express.js"]
+          skills: ["Java Spring Boot", "Node.js"]
         },
         {
           title: "Databases",
-          skills: ["MySQL", "MongoDB", "PostgreSQL", "H2"]
+          skills: ["MySQL", "PostgreSQL", "H2"]
         },
         {
           title: "Tools & Platforms",
@@ -552,8 +553,8 @@ function App() {
         },
         {
           title: "Core Concepts",
-          skills: ["OOP", "DBMS", "Data Structures",
-            "Distributed Systems"]
+          skills: ["OOP", "DBMS", "Data Structures"
+            ]
         }
       ].map((category) => (
 
